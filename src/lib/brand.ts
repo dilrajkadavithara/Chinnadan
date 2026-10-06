@@ -25,7 +25,7 @@ export const BRAND = {
     registration: "KL-45-L-9677",
     capacity: "below 6000L",
   },
-  domain: "https://chinnadan.online",
+  domain: "https://www.chinnadan.online",
   gbpReviewLink: process.env.NEXT_PUBLIC_GBP_REVIEW_LINK || "https://g.page/chinnadan",
   rate: {
     residentialMaxPerLoad: 4500,

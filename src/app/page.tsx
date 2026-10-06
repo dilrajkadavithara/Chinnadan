@@ -1,11 +1,24 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { BRAND } from "@/lib/brand";
 import { SERVICES } from "@/lib/services-data";
 import { SERVICE_AREAS } from "@/lib/areas-data";
 import QuickQuoteForm from "@/components/QuickQuoteForm";
 import PriceCallout from "@/components/PriceCallout";
 import LicenseCallout from "@/components/LicenseCallout";
+
+export const metadata: Metadata = {
+  title: "Septic Tank Cleaning Kochi | Licensed KMC Operator | Chinnadan",
+  description: "Licensed septic tank cleaning in Kochi & Ernakulam at the Kochi Corporation-approved rate of ₹4,500/load. 24-hour service across Vyttila, Maradu, Thrippunithura & more. KMC License KMCSW2025133.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Septic Tank Cleaning Kochi | Licensed KMC Operator | Chinnadan",
+    description: "Licensed septic tank cleaning in Kochi & Ernakulam. ₹4,500/load Corporation-approved rate. 24-hour service. KMC License KMCSW2025133.",
+    url: BRAND.domain,
+    images: [{ url: "/assets/og-home.jpg", width: 1200, height: 630, alt: "Chinnadan Septic Services — Licensed Kochi Corporation Operator" }],
+  },
+};
 
 export default function Home() {
   return (
@@ -481,8 +494,7 @@ export default function Home() {
                 "description": "Licensed 24-hour septic tank cleaning in Kochi & Ernakulam. KMC-approved rate ₹4,500/load.",
                 "isPartOf": { "@id": `${BRAND.domain}/#website` },
                 "about": { "@id": `${BRAND.domain}/#business` },
-                "inLanguage": "en-IN",
-                "breadcrumb": { "@id": `${BRAND.domain}/#breadcrumb-home` }
+                "inLanguage": "en-IN"
               },
               {
                 "@type": ["LocalBusiness", "ProfessionalService"],
@@ -538,13 +550,6 @@ export default function Home() {
                   "description": BRAND.license.bylaw
                 }],
                 "founder": { "@type": "Person", "name": "Vysakh Das" }
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": `${BRAND.domain}/#breadcrumb-home`,
-                "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": BRAND.domain }
-                ]
               },
               {
                 "@type": "FAQPage",

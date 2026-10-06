@@ -98,9 +98,84 @@ export default function ServicesPage() {
                         </>
                       )}
 
-                      {/* Add more service-specific content here following the same pattern */}
-                      {s.id !== 'septic-tank-cleaning' && s.id !== 'soak-pit-cleaning' && (
-                        <p className="text-gray-500 italic">Detailed service breakdown for {s.title} as per site_copy.md content sections. Professional licensed service delivered across all Ernakulam localities.</p>
+                      {s.id === 'stp-maintenance' && (
+                        <>
+                          <p>Sewage Treatment Plant (STP) maintenance keeps apartment complexes, commercial buildings, and gated communities in Kochi and Ernakulam compliant with Kerala Pollution Control Board norms and resident expectations. Chinnadan services STPs ranging from 10 KLD (small apartment blocks) to 150+ KLD (large residential complexes and commercial parks) across all seven of our service areas.</p>
+                          <h3 className="text-xl font-bold text-brand-primary mt-8 mb-4">What&apos;s included</h3>
+                          <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Scheduled desludging of settling and aeration tanks</li>
+                            <li>Biological media inspection and bacterial dosing</li>
+                            <li>Pump and blower health check with performance logs</li>
+                            <li>Odour control and chemical dosing calibration</li>
+                            <li>Discharge water quality visual check and sample collection</li>
+                            <li>Compliance log for building associations and audits</li>
+                            <li>Licensed sludge disposal at Corporation-approved sites</li>
+                          </ul>
+                          <div className="mt-8 p-6 bg-brand-primary/5 rounded-xl border border-brand-primary/10">
+                            <h4 className="font-bold text-brand-primary mb-2">AMC contracts available</h4>
+                            <p className="text-sm text-gray-600">Monthly, quarterly, and annual STP maintenance contracts are available for buildings of 20+ units. Contract pricing typically works out significantly cheaper than per-visit billing — and gives residents a predictable schedule. Call <strong className="text-brand-primary">{BRAND.phone}</strong> for an on-site assessment and quote.</p>
+                          </div>
+                        </>
+                      )}
+
+                      {s.id === 'sewage-tank-cleaning' && (
+                        <>
+                          <p>Sewage tank cleaning covers the larger holding, pumping, and sump tanks found in apartment complexes, hostels, hospitals, hotels, and institutional buildings across Kochi and Ernakulam. These tanks handle significantly higher volumes than residential septic systems — a single apartment block&apos;s sewage sump may hold 10,000 to 50,000 litres, and overflow events risk basement flooding, equipment damage, and health hazards.</p>
+                          <h3 className="text-xl font-bold text-brand-primary mt-8 mb-4">What&apos;s included</h3>
+                          <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Pre-service site survey — access, confined-space clearance, residents notification</li>
+                            <li>Full liquid and sludge extraction with our vacuum tanker</li>
+                            <li>Tank wall inspection for cracks, root intrusion, or baffle damage</li>
+                            <li>Pump chamber cleaning and float-switch check</li>
+                            <li>Odour neutralisation and surface disinfection on completion</li>
+                            <li>Licensed disposal at Kochi Corporation-approved sites with manifest</li>
+                            <li>GST-compliant invoice with KMC license number for building records</li>
+                          </ul>
+                          <div className="mt-8 p-6 bg-brand-primary/5 rounded-xl border border-brand-primary/10">
+                            <h4 className="font-bold text-brand-primary mb-2">Emergency and scheduled service</h4>
+                            <p className="text-sm text-gray-600">We handle both scheduled sewage tank maintenance (quarterly / half-yearly) and emergency overflow response — 24 hours, every day across Vyttila, Maradu, Kakkanad and all our service areas. Multiple-load jobs and oversized tanks are quoted after an on-site assessment.</p>
+                          </div>
+                        </>
+                      )}
+
+                      {s.id === 'grease-trap-cleaning' && (
+                        <>
+                          <p>Restaurants, hotels, hospital kitchens, catering operations, and food courts in Kochi are required to install and regularly maintain grease traps (FOG interceptors) under Kerala Pollution Control Board norms and Kochi Corporation drainage bylaws. A poorly maintained grease trap causes drain blockages, foul odours, kitchen downtime, and — most seriously — penalty notices from the Corporation.</p>
+                          <h3 className="text-xl font-bold text-brand-primary mt-8 mb-4">What&apos;s included</h3>
+                          <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Full extraction of accumulated fats, oils, grease, and food solids</li>
+                            <li>Interior wall scraping and high-pressure wash of baffles</li>
+                            <li>Inlet and outlet pipe check for grease build-up</li>
+                            <li>Trap re-filling with clean water and operational handover</li>
+                            <li>Service log entry for your FSSAI / Corporation compliance file</li>
+                            <li>Scheduled visits — weekly, fortnightly, or monthly depending on kitchen volume</li>
+                            <li>Licensed grease waste disposal — no illegal drain discharge</li>
+                          </ul>
+                          <div className="mt-8 p-6 bg-brand-primary/5 rounded-xl border border-brand-primary/10">
+                            <h4 className="font-bold text-brand-primary mb-2">Commercial AMC rates</h4>
+                            <p className="text-sm text-gray-600">Most of our restaurant customers are on monthly or fortnightly contracts, which keeps the kitchen draining smoothly and provides a documented compliance trail. We&apos;re happy to assess your trap size and kitchen volume, then quote. Call <strong className="text-brand-primary">{BRAND.phone}</strong> or WhatsApp for a site visit.</p>
+                          </div>
+                        </>
+                      )}
+
+                      {s.id === 'drain-sewer-cleaning' && (
+                        <>
+                          <p>Blocked kitchen drains, slow bathroom flows, backed-up external sewer lines, and manhole overflows are among the most common calls we take — often as 24-hour emergencies. Chinnadan clears residential and commercial drains across Vyttila, Maradu, Thrippunithura, Udayamperoor, Mulanthuruthy, Chottanikkara, and Kakkanad using vacuum extraction and, where needed, manual rodding.</p>
+                          <h3 className="text-xl font-bold text-brand-primary mt-8 mb-4">What&apos;s included</h3>
+                          <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                            <li>Diagnosis of the blockage location and probable cause</li>
+                            <li>Mechanical clearance of accessible blockages (hair, grease, debris, roots)</li>
+                            <li>Vacuum extraction of standing sewage and backed-up water</li>
+                            <li>Sewer line flushing to restore normal flow</li>
+                            <li>Visual inspection of exposed line sections for cracks or collapse</li>
+                            <li>Recommendations if a deeper structural issue is likely (collapsed line, root ingress)</li>
+                            <li>Site cleanup and disinfection on completion</li>
+                          </ul>
+                          <div className="mt-8 p-6 bg-brand-primary/5 rounded-xl border border-brand-primary/10">
+                            <h4 className="font-bold text-brand-primary mb-2">Common underlying issues</h4>
+                            <p className="text-sm text-gray-600">A persistent kitchen or bathroom blockage is frequently a symptom of a full septic tank, a failing soak pit, or a collapsed outer sewer line — not just a clog at the fixture. We&apos;ll tell you honestly if the drain cleaning is a short-term fix versus if the tank needs cleaning or the soak pit needs restoration. Call <strong className="text-brand-primary">{BRAND.phone}</strong> for a same-day visit.</p>
+                          </div>
+                        </>
                       )}
                     </div>
 

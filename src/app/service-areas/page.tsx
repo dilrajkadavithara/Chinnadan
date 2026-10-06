@@ -85,8 +85,7 @@ export default function ServiceAreasHubPage() {
                 "description": "Chinnadan serves Vyttila, Maradu, Thrippunithura, Udayamperoor, Mulanthuruthy, Chottanikkara, Kakkanad.",
                 "isPartOf": { "@id": `${BRAND.domain}/#website` },
                 "inLanguage": "en-IN",
-                "breadcrumb": { "@id": `${BRAND.domain}/service-areas#breadcrumb
-` }
+                "breadcrumb": { "@id": `${BRAND.domain}/service-areas#breadcrumb` }
               },
               {
                 "@type": "BreadcrumbList",

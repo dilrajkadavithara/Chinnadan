@@ -119,7 +119,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 "@id": `${BRAND.domain}/blog/${slug}#article`,
                 "headline": content.title,
                 "description": content.metaDesc,
-                "datePublished": "2025-05-01",
+                "datePublished": post.date,
+                "dateModified": post.date,
+                "image": `${BRAND.domain}/assets/chinnadan-team-septic-cleaning-kochi.jpg`,
                 "author": { "@type": "Organization", "name": "Chinnadan Septic Services", "url": BRAND.domain },
                 "publisher": { "@id": `${BRAND.domain}/#organization` },
                 "mainEntityOfPage": { "@type": "WebPage", "@id": `${BRAND.domain}/blog/${slug}#webpage` }

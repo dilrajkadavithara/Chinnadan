@@ -178,7 +178,11 @@ export default async function ServiceAreaPage({ params }: { params: Promise<{ sl
                 ]
               },
               {
+                "@type": "Service",
+                "@id": `${BRAND.domain}/service-areas/${slug}#service`,
                 "name": `Septic tank cleaning in ${area.name}`,
+                "serviceType": "Septic tank cleaning",
+                "description": `Kochi Corporation-licensed septic tank cleaning, soak pit cleaning, and sewage services in ${area.name}, Ernakulam. KMC License ${BRAND.license.number}. 24-hour emergency response.`,
                 "provider": { "@id": `${BRAND.domain}/#business` },
                 "areaServed": { "@type": "City", "name": area.name, "containedInPlace": "Ernakulam, Kerala, India" }
               }
