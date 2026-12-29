@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!content) return {};
 
   return {
-    title: content.metaTitle,
+    title: { absolute: content.metaTitle },
     description: content.metaDesc,
     alternates: {
       canonical: `/service-areas/${slug}`,
