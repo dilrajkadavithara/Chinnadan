@@ -7,8 +7,8 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Services — Septic, Soak Pit, STP, Drain",
-  description: "Full septic tank cleaning, soak pit, STP maintenance, sewage, grease trap, drain cleaning across Ernakulam. KMC-licensed, 24-hour, corporation-approved pricing.",
+  title: "Septic Tank Cleaning Services Kochi — ₹4,500/Load, 24-Hour | Chinnadan",
+  description: "Licensed septic tank cleaning, soak pit, STP maintenance, sewage, grease trap & drain services across Kochi & Ernakulam. ₹4,500/load Corporation rate. KMC License KMCSW2025133. Call 62388 04932.",
   alternates: {
     canonical: "/services",
   },

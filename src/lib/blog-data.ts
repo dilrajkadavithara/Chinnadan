@@ -8,6 +8,13 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "septic-tank-cleaning-cost-kochi-2027",
+    title: "Septic Tank Cleaning Cost in Kochi 2027 — Full Price Breakdown",
+    description: "What septic tank cleaning actually costs in Kochi for 2027. Residential ₹4,500/load, apartment rates, commercial AMC pricing — straight from a licensed operator.",
+    date: "2026-12-28",
+    contentSection: "Blog post 4 — pricing deep dive",
+  },
+  {
     slug: "septic-tank-overflowing-what-to-do",
     title: "Septic Tank Overflowing? Here is Exactly What to Do",
     description: "A step-by-step emergency guide for when your septic tank starts overflowing.",

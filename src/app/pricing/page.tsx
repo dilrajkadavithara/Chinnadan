@@ -6,8 +6,8 @@ import QuickQuoteForm from "@/components/QuickQuoteForm";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Septic Tank Cleaning Cost Kerala | ₹4,500/Load KMC-Approved",
-  description: "Kochi septic tank cleaning cost: ₹4,500/load max at KMC-approved rate. Commercial discounts. Licensed KMCSW2025133.",
+  title: "Septic Tank Cleaning Cost Kochi 2027 | ₹4,500/Load Price List | Chinnadan",
+  description: "Septic tank cleaning price in Kochi: ₹4,500 per load (KMC-approved maximum rate). Residential, apartment, STP & commercial rates. Licensed KMCSW2025133. Call +91 62388 04932.",
   alternates: {
     canonical: "/pricing",
   },
@@ -123,6 +123,61 @@ export default function PricingPage() {
                 </div>
               </div>
               
+              {/* Price by property type — targets long-tail queries */}
+              <div className="space-y-6">
+                <h2 className="text-3xl font-black text-brand-primary">Septic tank cleaning price by property type</h2>
+                <p className="text-gray-600 font-medium">Here is what septic tank cleaning typically costs in Kochi and Ernakulam based on the type of property. All rates below reflect the Kochi Corporation-approved rate card.</p>
+                <div className="overflow-x-auto rounded-2xl border border-gray-100 shadow-sm">
+                  <table className="w-full text-left text-sm border-collapse">
+                    <thead className="bg-brand-gray-dark text-white uppercase tracking-widest text-[10px] font-black">
+                      <tr>
+                        <th className="px-6 py-4">Property type</th>
+                        <th className="px-6 py-4">Typical cost</th>
+                        <th className="px-6 py-4">Loads needed</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-bold text-brand-gray-dark">
+                      <tr>
+                        <td className="px-6 py-5">3-4 BHK home</td>
+                        <td className="px-6 py-5 text-brand-primary">₹4,500</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">1 load</td>
+                      </tr>
+                      <tr className="bg-gray-50/50">
+                        <td className="px-6 py-5">Villa / large home</td>
+                        <td className="px-6 py-5 text-brand-primary">₹9,000 – ₹13,500</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">2-3 loads</td>
+                      </tr>
+                      <tr>
+                        <td className="px-6 py-5">Apartment (10-30 units)</td>
+                        <td className="px-6 py-5 text-brand-primary">₹18,000 – ₹36,000</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">4-8 loads</td>
+                      </tr>
+                      <tr className="bg-gray-50/50">
+                        <td className="px-6 py-5">Apartment (30+ units)</td>
+                        <td className="px-6 py-5 text-brand-secondary italic">Custom quote</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">On-site survey</td>
+                      </tr>
+                      <tr>
+                        <td className="px-6 py-5">STP maintenance AMC</td>
+                        <td className="px-6 py-5 text-brand-primary">₹8,000 – ₹25,000/mo</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">Based on KLD</td>
+                      </tr>
+                      <tr className="bg-gray-50/50">
+                        <td className="px-6 py-5">Restaurant grease trap</td>
+                        <td className="px-6 py-5 text-brand-primary">₹2,500 – ₹6,000</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">Per visit</td>
+                      </tr>
+                      <tr>
+                        <td className="px-6 py-5">Drain / sewer unblocking</td>
+                        <td className="px-6 py-5 text-brand-primary">₹1,500 – ₹4,500</td>
+                        <td className="px-6 py-5 text-gray-500 font-medium">By severity</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-sm text-gray-500 font-medium italic">Volume discounts apply automatically for apartment and commercial customers. Monthly AMC contracts for STPs typically save 30-40% vs per-visit billing.</p>
+              </div>
+
               {/* Competition section */}
               <div className="p-10 rounded-3xl bg-brand-gray-dark text-white space-y-6">
                 <h2 className="text-3xl font-black text-brand-amber italic leading-tight">Why competitors quote differently</h2>
