@@ -6,7 +6,7 @@ import QuickQuoteForm from "@/components/QuickQuoteForm";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Septic Tank Cleaning Cost Kochi 2027 | ₹4,500/Load Price List | Chinnadan",
+  title: "Septic Tank Cleaning Cost Kochi 2027 | ₹4,500/Load Price List",
   description: "Septic tank cleaning price in Kochi: ₹4,500 per load (KMC-approved maximum rate). Residential, apartment, STP & commercial rates. Licensed KMCSW2025133. Call +91 62388 04932.",
   alternates: {
     canonical: "/pricing",

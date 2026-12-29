@@ -9,7 +9,9 @@ import PriceCallout from "@/components/PriceCallout";
 import LicenseCallout from "@/components/LicenseCallout";
 
 export const metadata: Metadata = {
-  title: "Septic Tank Cleaning Kochi | Licensed KMC Operator | Chinnadan",
+  title: {
+    absolute: "Septic Tank Cleaning Kochi | Licensed KMC Operator | Chinnadan",
+  },
   description: "Licensed septic tank cleaning in Kochi & Ernakulam at the Kochi Corporation-approved rate of ₹4,500/load. 24-hour service across Vyttila, Maradu, Thrippunithura & more. KMC License KMCSW2025133.",
   alternates: { canonical: "/" },
   openGraph: {

@@ -3,7 +3,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Septic Tank Cleaning Cost Kochi FAQ — ₹4,500/Load Explained | Chinnadan",
+  title: "Septic Tank Cleaning Cost Kochi FAQ — ₹4,500/Load Explained",
   description: "Septic tank cleaning price, charges, rate, service time, emergency response — all your Kochi septic cleaning questions answered. KMC-approved rates, licensed operator. Call +91 62388 04932.",
   alternates: {
     canonical: "/faq",
