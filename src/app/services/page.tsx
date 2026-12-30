@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/services",
   },
+  openGraph: {
+    url: "/services",
+  },
 };
 
 export default function ServicesPage() {

@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/contact",
   },
+  openGraph: {
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {

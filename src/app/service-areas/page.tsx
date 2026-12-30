@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/service-areas",
   },
+  openGraph: {
+    url: "/service-areas",
+  },
 };
 
 export default function ServiceAreasHubPage() {

@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/faq",
   },
+  openGraph: {
+    url: "/faq",
+  },
 };
 
 const FAQ_SECTIONS = [
